@@ -125,7 +125,7 @@
 
         // Helper to check if a URL is relative
         function isRelative(url) {
-            const result = typeof url === 'string' && !/^(?:[a-z]+:)?\/\//i.test(url) && url[0] !== '/';
+            const result = typeof url === 'string' && !/^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(url) && url[0] !== '/';
             return result;
         }
 
